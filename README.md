@@ -2,15 +2,29 @@
 
 # Hi, I'm Leo Bancroft 👋
 
-<a href="https://em-lyon.com/"><img src="https://res.cloudinary.com/emlyon/image/upload/v1643968730/EMWH-logos/Logos-corporate/logo_RGPD_didomi.png" height="84" alt="emlyon business school logo" /></a>
-    
-<a href="https://www.ec-lyon.fr/"><img src="https://www.ec-lyon.fr/sites/default/files/styles/paragraph_image/public/content/paragraphs/images/2024-10/2024_logo-centrale-h_rouge_rvb.jpg.webp?itok=HLJ5ltN7" height="70" alt="Centrale Lyon logo" /></a>
+<a href="https://em-lyon.com/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/emlyon-dark.png" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/emlyon-light.png" />
+    <img src="https://res.cloudinary.com/emlyon/image/upload/v1643968730/EMWH-logos/Logos-corporate/logo_RGPD_didomi.png" height="72" alt="emlyon business school" />
+  </picture>
+</a>
+      
+<a href="https://www.ec-lyon.fr/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/centrale-lyon-dark.png" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/centrale-lyon-light.png" />
+    <img src="https://www.ec-lyon.fr/sites/default/files/styles/paragraph_image/public/content/paragraphs/images/2024-10/2024_logo-centrale-h_rouge_rvb.jpg.webp?itok=HLJ5ltN7" height="64" alt="École Centrale de Lyon" />
+  </picture>
+</a>
 
 ### BSc Data Science for Responsible Business
 
-**Data science · AI · software · education technology · wearables**
+**Data science · AI · full-stack software · optimization · wearables**
 
 [![GitHub](https://img.shields.io/badge/GitHub-Leo--bncf-181717?style=flat&logo=github)](https://github.com/Leo-bncf)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Leo%20Bancroft-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE)
+[![Email](https://img.shields.io/badge/Contact-Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:YOUR-EMAIL@DOMAIN.COM)
 ![Location](https://img.shields.io/badge/Lyon-France-2563EB?style=flat)
 
 </div>
@@ -19,50 +33,70 @@
 
 ## About me
 
-I’m studying **Data Science for Responsible Business** at emlyon and École Centrale de Lyon. I enjoy taking a problem from the first idea through to a working product, learning across mathematics, data, AI, software and business as I build.
+I’m studying **Data Science for Responsible Business** at **emlyon business school** and **École Centrale de Lyon**. I focus on taking complex problems from first principles to shipped products—working across mathematical optimization, AI, full-stack software, hardware prototyping, and business strategy.
 
-Rugby is a big part of my life too. I’ve played for Montpellier Hérault Rugby and RC Jacou, competed at national level and taken on captain responsibilities.
+Outside of building, rugby is a big part of my life. I’ve played for **Montpellier Hérault Rugby** and **RC Jacou**, competing at national level and taking on team captaincy responsibilities.
+
+---
 
 ## What I’m building
 
-### <a href="https://schedual-pro.com/"><img src="https://img.shields.io/badge/SCHEDUAL-3157D5?style=for-the-badge" alt="Schedual" /></a> · Timetabling for real curricula   <a href="https://github.com/Schedual-pro"><img src="https://img.shields.io/badge/GitHub-Schedual--pro-181717?style=flat&logo=github" alt="Schedual GitHub" /></a>
+### <a href="https://schedual-pro.com/"><img src="https://img.shields.io/badge/SCHEDUAL-3157D5?style=for-the-badge" alt="Schedual" /></a> <a href="https://github.com/Schedual-pro"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github" alt="Schedual GitHub" /></a>
+**Automated master timetabling for complex school curricula**
 
-Schedual helps schools generate a whole-school timetable that respects student choices, curriculum rules, teacher availability and room capacity. It began with the IB, including DP HL/SL combinations, shared classes and the core, and is designed to support other curricula too.
+Schedual generates clash-free, whole-school timetables that balance student course choices, curriculum rules, teacher availability, and room capacity. Built initially for **IB continuum schools**—handling DP HL/SL combinations, shared classes, and core requirements across 900+ student schedules—and architected to support multi-curriculum institutions.
 
-As a co-founder, I work across the product from understanding school workflows to building the software. My focus includes the **constraint-optimisation engine**: translating curriculum and school rules into a model the solver can use, then connecting that work to the product schools use. I’m also involved in the website, front end and backend.
+- **My role (Co-founder):** Designing the **constraint-optimization engine** that translates messy school rules into solvable mathematical models, and building out the web application, front end, and backend infrastructure.
 
-### <a href="https://scholr.pro/"><img src="https://img.shields.io/badge/SCHOLR-159477?style=for-the-badge" alt="Scholr" /></a> · School management for international schools   <a href="https://github.com/Scholr-pro"><img src="https://img.shields.io/badge/GitHub-Scholr--pro-181717?style=flat&logo=github" alt="Scholr GitHub" /></a>
+---
 
-Scholr brings core school workflows into one platform: student records, class lists, gradebooks, attendance, messaging, timetables and portals for students and families. For IB schools, it also accounts for **CAS, the Extended Essay and TOK**, while supporting schools that run multiple curricula and grading systems.
+### <a href="https://scholr.pro/"><img src="https://img.shields.io/badge/SCHOLR-159477?style=for-the-badge" alt="Scholr" /></a> <a href="https://github.com/Scholr-pro"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github" alt="Scholr GitHub" /></a>
+**All-in-one school management for international schools**
 
-I’m helping shape Scholr from the product idea through to the software and user experience. The key challenge is making the platform fit how schools actually work across the **PYP, MYP and Diploma Programme**, while keeping its structure flexible enough for international schools with more than one curriculum.
+Scholr unifies core academic and administrative workflows—student records, class rosters, gradebooks, attendance, messaging, timetables, and family portals—into a single system. For IB schools, it natively tracks **CAS, the Extended Essay, and TOK**, while remaining flexible enough for international schools running multiple curricula and grading scales.
 
-### <a href="https://kairios.tech/"><img src="https://img.shields.io/badge/KAIRIOS-0F172A?style=for-the-badge" alt="Kairios" /></a> · Connected watches for athletes & everyday performance   <a href="https://github.com/Kairios-Tech"><img src="https://img.shields.io/badge/GitHub-Kairios--Tech-181717?style=flat&logo=github" alt="Kairios GitHub" /></a>
+- **My role:** Shaping product architecture, UX, and full-stack implementation so the platform reflects how schools actually operate across **PYP, MYP, and Diploma Programme** workflows.
 
-Kairios is a wearable technology company building connected smartwatches designed for both athletic performance and everyday use.
+---
 
-I’m working on taking Kairios from early concept to product—bridging hardware prototyping, embedded/companion software, health and activity data pipelines, and overall brand and product direction.
+### <a href="https://kairios.tech/"><img src="https://img.shields.io/badge/KAIRIOS-0F172A?style=for-the-badge" alt="Kairios" /></a> <a href="https://github.com/Kairios-Tech"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github" alt="Kairios GitHub" /></a>
+**Connected smartwatches for athletes and everyday performance**
 
-### Other projects
+Kairios is a wearable technology venture developing connected watches engineered for athletic performance, recovery tracking, and daily wear.
 
-- **Amphi** — an open-source project exploring how lecture audio and student notes can become structured, collaborative course notes.
-- **Open-source fitness tracker** — developing a compact, screenless wearable concept that syncs health and activity data with a custom app.
+- **My role (Founder):** Leading the transition from early R&D to product—spanning hardware prototyping, sensor and health data pipelines, companion software, and brand direction.
 
-## Technologies and topics
+---
+
+### Other projects & R&D
+
+- **Amphi** — An open-source tool turning lecture audio and rough student notes into structured, collaborative study material.
+- **Screenless Fitness Tracker (Open-Source R&D)** — A compact, screenless wearable prototype and custom companion app built to explore biometric data syncing and low-power hardware architecture ahead of Kairios.
+
+---
+
+## Technologies & focus areas
 
 <div align="center">
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 
-Mathematics · Data analysis · Artificial intelligence · Programming · Optimisation · Responsible technology
+**Mathematical Optimization · Data Science · Artificial Intelligence · Full-Stack Engineering · Embedded & Wearables**
 
 </div>
 
-## GitHub stats
+---
+
+## GitHub activity
 
 <div align="center">
 
@@ -71,7 +105,7 @@ Mathematics · Data analysis · Artificial intelligence · Programming · Optimi
 
 </div>
 
-## Contribution snake
+<br />
 
 <div align="center">
 
@@ -87,6 +121,6 @@ Mathematics · Data analysis · Artificial intelligence · Programming · Optimi
 
 <div align="center">
 
-*Learning, building and improving one project at a time.*
+*Building across software, optimization, and hardware — one product at a time.*
 
 </div>
