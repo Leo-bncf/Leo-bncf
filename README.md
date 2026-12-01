@@ -3,12 +3,12 @@
 # Hi, I'm Leo Bancroft 👋
 
 <a href="https://em-lyon.com/"><img src="https://res.cloudinary.com/emlyon/image/upload/v1643968730/EMWH-logos/Logos-corporate/logo_RGPD_didomi.png" height="84" alt="emlyon business school logo" /></a>
-&nbsp;&nbsp;&nbsp;&nbsp;
+    
 <a href="https://www.ec-lyon.fr/"><img src="https://www.ec-lyon.fr/sites/default/files/styles/paragraph_image/public/content/paragraphs/images/2024-10/2024_logo-centrale-h_rouge_rvb.jpg.webp?itok=HLJ5ltN7" height="70" alt="Centrale Lyon logo" /></a>
 
 ### BSc Data Science for Responsible Business
 
-**Data science · AI · software · education technology**
+**Data science · AI · software · education technology · wearables**
 
 [![GitHub](https://img.shields.io/badge/GitHub-Leo--bncf-181717?style=flat&logo=github)](https://github.com/Leo-bncf)
 ![Location](https://img.shields.io/badge/Lyon-France-2563EB?style=flat)
@@ -36,6 +36,12 @@ As a co-founder, I work across the product from understanding school workflows t
 Scholr brings core school workflows into one platform: student records, class lists, gradebooks, attendance, messaging, timetables and portals for students and families. For IB schools, it also accounts for **CAS, the Extended Essay and TOK**, while supporting schools that run multiple curricula and grading systems.
 
 I’m helping shape Scholr from the product idea through to the software and user experience. The key challenge is making the platform fit how schools actually work across the **PYP, MYP and Diploma Programme**, while keeping its structure flexible enough for international schools with more than one curriculum.
+
+### <a href="https://kairios.tech/"><img src="https://img.shields.io/badge/KAIRIOS-0F172A?style=for-the-badge" alt="Kairios" /></a> · Connected watches for athletes & everyday performance <a href="https://github.com/Kairios-Tech"><img src="https://img.shields.io/badge/GitHub-Kairios--Tech-181717?style=flat&logo=github" alt="Kairios GitHub" /></a>
+
+Kairios is a wearable technology company building connected smartwatches designed for both athletic performance and everyday use.
+
+I’m working on taking Kairios from early concept to product—bridging hardware prototyping, embedded/companion software, health and activity data pipelines, and overall brand and product direction.
 
 ### Other projects
 
