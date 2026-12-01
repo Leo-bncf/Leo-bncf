@@ -2,17 +2,23 @@
 
 # Hi, I'm Leo Bancroft 👋
 
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=3157D5¢er=true&vCenter=true&width=650&lines=BSc+Data+Science+for+Responsible+Business;Co-founder+%40Schedual-pro+%26+Founder+%40Kairios-Tech;Mathematical+Optimization+%C2%B7+AI+%C2%B7+Full-Stack;Connected+Wearables+%26+Education+Technology" alt="Typing SVG" />
+</a>
+
+<br />
+
 <a href="https://em-lyon.com/"><img src="https://res.cloudinary.com/emlyon/image/upload/v1643968730/EMWH-logos/Logos-corporate/logo_RGPD_didomi.png" height="84" alt="emlyon business school logo" /></a>
     
 <a href="https://www.ec-lyon.fr/"><img src="https://www.ec-lyon.fr/sites/default/files/styles/paragraph_image/public/content/paragraphs/images/2024-10/2024_logo-centrale-h_rouge_rvb.jpg.webp?itok=HLJ5ltN7" height="70" alt="Centrale Lyon logo" /></a>
 
-### BSc Data Science for Responsible Business
-
-**Data science · AI · full-stack software · optimization · wearables**
+<br /><br />
 
 [![GitHub](https://img.shields.io/badge/GitHub-Leo--bncf-181717?style=flat&logo=github)](https://github.com/Leo-bncf)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Leo%20Bancroft-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE)
-[![Email](https://img.shields.io/badge/Contact-Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:YOUR-EMAIL@DOMAIN.COM)
+[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-Leo--bncf-FFD21E?style=flat&logo=huggingface&logoColor=black)](https://huggingface.co/Leo-bncf)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-L%C3%A9o%20Bancroft-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/l%C3%A9o-bancroft/)
+[![emlyon Email](https://img.shields.io/badge/emlyon-Email-E2001A?style=flat&logo=gmail&logoColor=white)](mailto:leo.bancroft@edu.em-lyon.com)
+[![Centrale Lyon Email](https://img.shields.io/badge/Centrale%20Lyon-Email-B22222?style=flat&logo=gmail&logoColor=white)](mailto:leo.bancroft@etu.ec-lyon.fr)
 ![Location](https://img.shields.io/badge/Lyon-France-2563EB?style=flat)
 
 </div>
@@ -21,47 +27,71 @@
 
 ## About me
 
-I’m pursuing a joint **BSc in Data Science for Responsible Business** across **emlyon business school** and **École Centrale de Lyon**—a dual environment that shapes how I build: combining engineering rigor, mathematical modeling, and AI with product sense and real-world execution.
+I’m pursuing a joint **BSc in Data Science for Responsible Business** across **emlyon business school** and **École Centrale de Lyon**—combining mathematical modeling, AI, and engineering rigor with product execution and business strategy.
 
-I’m driven by taking complex, messy problems from a blank page to a working product people actually use. Whether I’m modeling NP-hard school timetabling constraints, architecting multi-curriculum school software, or prototyping connected wearable hardware, I enjoy working across the entire stack—from backend logic and data pipelines to interfaces and commercial strategy.
+I focus on taking complex problems from a blank page to shipped products. Whether modeling NP-hard school timetabling constraints, architecting multi-curriculum education software, or prototyping connected wearable hardware, I build across the entire stack—from backend logic and data pipelines to interfaces and commercial direction.
 
-Outside of tech and studies, **rugby** has been a defining part of my life. Having played for **Montpellier Hérault Rugby** and **RC Jacou**, competed at national level, and served as team captain, I bring that same team-first discipline, resilience under pressure, and ownership into every venture I build.
+Outside of building, **rugby** has shaped how I work in teams. Having played for **Montpellier Hérault Rugby** and **RC Jacou**, competed at national level, and served as team captain, I bring that same discipline, resilience under pressure, and ownership into every project.
 
 ---
 
 ## What I’m building
 
 ### <a href="https://schedual-pro.com/"><img src="https://img.shields.io/badge/SCHEDUAL-3157D5?style=for-the-badge" alt="Schedual" /></a> <a href="https://github.com/Schedual-pro"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github" alt="Schedual GitHub" /></a>
-**Automated master timetabling for complex school curricula**
+**Automated master timetabling engine for complex school curricula**
 
-Schedual helps schools generate clash-free, whole-school timetables that respect student course choices, curriculum rules, teacher availability, and room capacity. Built initially for **IB continuum schools**—handling DP HL/SL combinations, shared classes, and core requirements across 900+ student schedules—and architected to support multi-curriculum institutions.
+<!-- OPTIONAL SCREENSHOT: Drag & drop a Schedual UI image in GitHub's editor, paste its URL below, and remove these comment tags
+<a href="https://schedual-pro.com/">
+  <img src="PASTE_GITHUB_ASSET_URL_HERE" alt="Schedual master timetable builder" width="100%" />
+</a>
+-->
 
-- **My role (Co-founder):** Designing the **constraint-optimization engine** that translates messy school rules into solvable mathematical models, and building out the web application, front end, and backend infrastructure.
+Master timetabling in international schools is a notoriously difficult combinatorial problem—requiring hundreds of individual student subject choices, split-level classes, teacher workloads, and specialized room capacities to align without clashes. Schedual replaces weeks of manual spreadsheet work with an automated scheduling engine built from the ground up for **IB continuum schools** (PYP, MYP, DP HL/SL combinations, TOK, and Core) and adaptable to multi-curriculum institutions.
+
+- **Constraint-Optimization Engine:** Formulating hard and soft school rules—teacher availability, consecutive period limits, shared cross-level classes, and room constraints—into mathematical models that generate clash-free schedules across **900+ student profiles**.
+- **Full-Stack Product & UX:** Building the interactive timetable grid, conflict-resolution diagnostics, and web infrastructure so academic coordinators can inspect, lock, and adjust schedules in real time.
+- **Commercial & School Discovery:** Working directly with IB school leaders and timetable coordinators to translate real operational edge cases into product features.
 
 ---
 
 ### <a href="https://scholr.pro/"><img src="https://img.shields.io/badge/SCHOLR-159477?style=for-the-badge" alt="Scholr" /></a> <a href="https://github.com/Scholr-pro"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github" alt="Scholr GitHub" /></a>
-**All-in-one school management for international schools**
+**Unified school management system for international schools**
 
-Scholr unifies core academic and administrative workflows—student records, class rosters, gradebooks, attendance, messaging, timetables, and family portals—into a single system. For IB schools, it natively tracks **CAS, the Extended Essay, and TOK**, while remaining flexible enough for international schools running multiple curricula and grading scales.
+<!-- OPTIONAL SCREENSHOT: Drag & drop a Scholr dashboard image in GitHub's editor, paste its URL below, and remove these comment tags
+<a href="https://scholr.pro/">
+  <img src="PASTE_GITHUB_ASSET_URL_HERE" alt="Scholr school management platform" width="100%" />
+</a>
+-->
 
-- **My role:** Shaping product architecture, UX, and full-stack implementation so the platform reflects how schools actually operate across **PYP, MYP, and Diploma Programme** workflows.
+International schools often stitch together fragmented tools for student records, grading, attendance, and IB core tracking. Scholr brings every core academic and administrative workflow into one cohesive platform—connecting teachers, administrators, students, and families.
+
+- **Native IB Continuum Support:** Dedicated workflows for **CAS reflections & portfolios, Extended Essay milestones, and TOK**, alongside custom grading scales for schools running **PYP, MYP, DP**, and national curricula side by side.
+- **Core Operational Modules:** End-to-end architecture covering student information systems (SIS), dynamic class rosters, multi-scale gradebooks, daily attendance, internal messaging, and live family portals.
+- **Product Architecture:** Designing a clean, low-friction interface that adapts to how international schools actually operate without forcing rigid templates.
 
 ---
 
 ### <a href="https://kairios.tech/"><img src="https://img.shields.io/badge/KAIRIOS-0F172A?style=for-the-badge" alt="Kairios" /></a> <a href="https://github.com/Kairios-Tech"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github" alt="Kairios GitHub" /></a>
-**Connected smartwatches for athletes and everyday performance**
+**Connected smartwatches engineered for athletes and everyday performance**
 
-Kairios is a wearable technology venture developing connected watches engineered for athletic performance, recovery tracking, and daily wear.
+<!-- OPTIONAL SCREENSHOT: Drag & drop a Kairios watch render/hero image in GitHub's editor, paste its URL below, and remove these comment tags
+<a href="https://kairios.tech/">
+  <img src="PASTE_GITHUB_ASSET_URL_HERE" alt="Kairios connected smartwatch" width="100%" />
+</a>
+-->
 
-- **My role (Founder):** Leading the transition from early R&D to product—spanning hardware prototyping, sensor and health data pipelines, companion software, and brand direction.
+Kairios is a wearable hardware and software venture building connected smartwatches designed to bridge high-precision athletic tracking with clean, everyday wearability.
+
+- **Hardware & Firmware R&D:** Prototyping compact sensor architectures, battery optimization strategies, and embedded firmware for continuous biometric and activity capture.
+- **Biometric Data Pipelines & Companion App:** Building the BLE sync layer, physiological analytics (training load, recovery metrics, sleep, and heart-rate trends), and mobile experience.
+- **Brand & Product Direction:** Defining industrial design language, positioning, and early user testing from zero to prototype.
 
 ---
 
-### Other projects & R&D
+### Other projects & open-source R&D
 
-- **Amphi** — An open-source tool turning lecture audio and rough student notes into structured, collaborative study material.
-- **Screenless Fitness Tracker (Open-Source R&D)** — A compact, screenless wearable prototype and custom companion app built to explore biometric data syncing and low-power hardware architecture ahead of Kairios.
+- **Amphi** — An open-source collaborative study tool that transforms raw lecture audio recordings and live student notes into structured, searchable course summaries.
+- **Screenless Fitness Tracker (Open-Source R&D)** — A minimalist, screenless wearable prototype and custom companion app built to test low-power sensor telemetry, BLE data synchronization, and health signal processing ahead of Kairios.
 
 ---
 
@@ -90,7 +120,7 @@ Kairios is a wearable technology venture developing connected watches engineered
 
 <div align="center">
 
-<img height="170" src="https://github-stats-extended.vercel.app/api?username=Leo-bncf&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" />
+<img height="170" src="https://github-stats-extended.vercel.app/api?username=Leo-bncf&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&count_private=true" alt="GitHub statistics" />
 <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Leo-bncf&layout=compact&theme=tokyonight&hide_border=true" alt="Most used programming languages" />
 
 </div>
