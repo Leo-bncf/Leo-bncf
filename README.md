@@ -130,10 +130,6 @@ Kairios is a wearable hardware and software venture building connected smartwatc
 <img height="175" src="https://streak-stats.demolab.com?user=Leo-bncf&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 <img height="175" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Leo-bncf&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 
-<br />
-
-<img width="92%" src="https://github-readme-activity-graph.vercel.app/graph?username=Leo-bncf&theme=tokyo-night&hide_border=true&area=true" alt="GitHub Contribution Graph" />
-
 <br /><br />
 
 <picture>
