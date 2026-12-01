@@ -34,10 +34,6 @@ Outside of tech and studies, **rugby** has been a defining part of my life. Havi
 ### <a href="https://schedual-pro.com/"><img src="https://img.shields.io/badge/SCHEDUAL-3157D5?style=for-the-badge" alt="Schedual" /></a> <a href="https://github.com/Schedual-pro"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github" alt="Schedual GitHub" /></a>
 **Automated master timetabling for complex school curricula**
 
-<a href="https://schedual-pro.com/">
-  <img src="./assets/schedual-preview.png" alt="Schedual timetable engine preview" width="100%" />
-</a>
-
 Schedual helps schools generate clash-free, whole-school timetables that respect student course choices, curriculum rules, teacher availability, and room capacity. Built initially for **IB continuum schools**—handling DP HL/SL combinations, shared classes, and core requirements across 900+ student schedules—and architected to support multi-curriculum institutions.
 
 - **My role (Co-founder):** Designing the **constraint-optimization engine** that translates messy school rules into solvable mathematical models, and building out the web application, front end, and backend infrastructure.
@@ -47,10 +43,6 @@ Schedual helps schools generate clash-free, whole-school timetables that respect
 ### <a href="https://scholr.pro/"><img src="https://img.shields.io/badge/SCHOLR-159477?style=for-the-badge" alt="Scholr" /></a> <a href="https://github.com/Scholr-pro"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github" alt="Scholr GitHub" /></a>
 **All-in-one school management for international schools**
 
-<a href="https://scholr.pro/">
-  <img src="./assets/scholr-preview.png" alt="Scholr platform preview" width="100%" />
-</a>
-
 Scholr unifies core academic and administrative workflows—student records, class rosters, gradebooks, attendance, messaging, timetables, and family portals—into a single system. For IB schools, it natively tracks **CAS, the Extended Essay, and TOK**, while remaining flexible enough for international schools running multiple curricula and grading scales.
 
 - **My role:** Shaping product architecture, UX, and full-stack implementation so the platform reflects how schools actually operate across **PYP, MYP, and Diploma Programme** workflows.
@@ -59,10 +51,6 @@ Scholr unifies core academic and administrative workflows—student records, cla
 
 ### <a href="https://kairios.tech/"><img src="https://img.shields.io/badge/KAIRIOS-0F172A?style=for-the-badge" alt="Kairios" /></a> <a href="https://github.com/Kairios-Tech"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github" alt="Kairios GitHub" /></a>
 **Connected smartwatches for athletes and everyday performance**
-
-<a href="https://kairios.tech/">
-  <img src="./assets/kairios-preview.png" alt="Kairios smartwatch preview" width="100%" />
-</a>
 
 Kairios is a wearable technology venture developing connected watches engineered for athletic performance, recovery tracking, and daily wear.
 
