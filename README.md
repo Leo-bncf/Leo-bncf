@@ -2,21 +2,9 @@
 
 # Hi, I'm Leo Bancroft 👋
 
-<a href="https://em-lyon.com/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/emlyon-dark.png" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/emlyon-light.png" />
-    <img src="https://res.cloudinary.com/emlyon/image/upload/v1643968730/EMWH-logos/Logos-corporate/logo_RGPD_didomi.png" height="72" alt="emlyon business school" />
-  </picture>
-</a>
-      
-<a href="https://www.ec-lyon.fr/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/centrale-lyon-dark.png" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/centrale-lyon-light.png" />
-    <img src="https://www.ec-lyon.fr/sites/default/files/styles/paragraph_image/public/content/paragraphs/images/2024-10/2024_logo-centrale-h_rouge_rvb.jpg.webp?itok=HLJ5ltN7" height="64" alt="École Centrale de Lyon" />
-  </picture>
-</a>
+<a href="https://em-lyon.com/"><img src="https://res.cloudinary.com/emlyon/image/upload/v1643968730/EMWH-logos/Logos-corporate/logo_RGPD_didomi.png" height="84" alt="emlyon business school logo" /></a>
+    
+<a href="https://www.ec-lyon.fr/"><img src="https://www.ec-lyon.fr/sites/default/files/styles/paragraph_image/public/content/paragraphs/images/2024-10/2024_logo-centrale-h_rouge_rvb.jpg.webp?itok=HLJ5ltN7" height="70" alt="Centrale Lyon logo" /></a>
 
 ### BSc Data Science for Responsible Business
 
@@ -33,9 +21,11 @@
 
 ## About me
 
-I’m studying **Data Science for Responsible Business** at **emlyon business school** and **École Centrale de Lyon**. I focus on taking complex problems from first principles to shipped products—working across mathematical optimization, AI, full-stack software, hardware prototyping, and business strategy.
+I’m pursuing a joint **BSc in Data Science for Responsible Business** across **emlyon business school** and **École Centrale de Lyon**—a dual environment that shapes how I build: combining engineering rigor, mathematical modeling, and AI with product sense and real-world execution.
 
-Outside of building, rugby is a big part of my life. I’ve played for **Montpellier Hérault Rugby** and **RC Jacou**, competing at national level and taking on team captaincy responsibilities.
+I’m driven by taking complex, messy problems from a blank page to a working product people actually use. Whether I’m modeling NP-hard school timetabling constraints, architecting multi-curriculum school software, or prototyping connected wearable hardware, I enjoy working across the entire stack—from backend logic and data pipelines to interfaces and commercial strategy.
+
+Outside of tech and studies, **rugby** has been a defining part of my life. Having played for **Montpellier Hérault Rugby** and **RC Jacou**, competed at national level, and served as team captain, I bring that same team-first discipline, resilience under pressure, and ownership into every venture I build.
 
 ---
 
@@ -44,7 +34,11 @@ Outside of building, rugby is a big part of my life. I’ve played for **Montpel
 ### <a href="https://schedual-pro.com/"><img src="https://img.shields.io/badge/SCHEDUAL-3157D5?style=for-the-badge" alt="Schedual" /></a> <a href="https://github.com/Schedual-pro"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github" alt="Schedual GitHub" /></a>
 **Automated master timetabling for complex school curricula**
 
-Schedual generates clash-free, whole-school timetables that balance student course choices, curriculum rules, teacher availability, and room capacity. Built initially for **IB continuum schools**—handling DP HL/SL combinations, shared classes, and core requirements across 900+ student schedules—and architected to support multi-curriculum institutions.
+<a href="https://schedual-pro.com/">
+  <img src="./assets/schedual-preview.png" alt="Schedual timetable engine preview" width="100%" />
+</a>
+
+Schedual helps schools generate clash-free, whole-school timetables that respect student course choices, curriculum rules, teacher availability, and room capacity. Built initially for **IB continuum schools**—handling DP HL/SL combinations, shared classes, and core requirements across 900+ student schedules—and architected to support multi-curriculum institutions.
 
 - **My role (Co-founder):** Designing the **constraint-optimization engine** that translates messy school rules into solvable mathematical models, and building out the web application, front end, and backend infrastructure.
 
@@ -52,6 +46,10 @@ Schedual generates clash-free, whole-school timetables that balance student cour
 
 ### <a href="https://scholr.pro/"><img src="https://img.shields.io/badge/SCHOLR-159477?style=for-the-badge" alt="Scholr" /></a> <a href="https://github.com/Scholr-pro"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github" alt="Scholr GitHub" /></a>
 **All-in-one school management for international schools**
+
+<a href="https://scholr.pro/">
+  <img src="./assets/scholr-preview.png" alt="Scholr platform preview" width="100%" />
+</a>
 
 Scholr unifies core academic and administrative workflows—student records, class rosters, gradebooks, attendance, messaging, timetables, and family portals—into a single system. For IB schools, it natively tracks **CAS, the Extended Essay, and TOK**, while remaining flexible enough for international schools running multiple curricula and grading scales.
 
@@ -61,6 +59,10 @@ Scholr unifies core academic and administrative workflows—student records, cla
 
 ### <a href="https://kairios.tech/"><img src="https://img.shields.io/badge/KAIRIOS-0F172A?style=for-the-badge" alt="Kairios" /></a> <a href="https://github.com/Kairios-Tech"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github" alt="Kairios GitHub" /></a>
 **Connected smartwatches for athletes and everyday performance**
+
+<a href="https://kairios.tech/">
+  <img src="./assets/kairios-preview.png" alt="Kairios smartwatch preview" width="100%" />
+</a>
 
 Kairios is a wearable technology venture developing connected watches engineered for athletic performance, recovery tracking, and daily wear.
 
